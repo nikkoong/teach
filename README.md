@@ -36,3 +36,7 @@ A pass to fix what an audit of all eight courses found. In short:
 ## GitHub Pages
 
 `index.html` is a redirect to `learning_path.html` so the project-site root (`https://nikkoong.github.io/teach/`) opens the curriculum. Both pages carry `noindex, nofollow`: unlisted, not access-controlled — anyone with the URL can read it once Pages is enabled.
+
+## Offline (PWA)
+
+Once GitHub Pages is enabled, open `https://nikkoong.github.io/teach/` in Safari once, then Share -> Add to Home Screen. `sw.js` caches `learning_path.html` (network-first, cache fallback), so the home-screen copy opens offline, e.g. on the subway, and refreshes itself when online. The iCloud/Documents by Readdle copy remains the backup if iOS evicts the cache.

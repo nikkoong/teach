@@ -32,3 +32,7 @@ A pass to fix what an audit of all eight courses found. In short:
 - **Cavitation:** venturi figure (~200 kPa), stand-off symbol, clearer E2.2, three diagrams, Versluis 2000 and linked sources.
 - **SDLC:** squash-commit hash carried through the pipeline, three new security criteria (AC8–AC10), new Module 15 on agents in the lifecycle, a pipeline diagram, two exercises per module, linked sources.
 - **Startup:** force-ranked interest scores and updated totals, tips box and employer check in Module 0, 9.6-month figure, sources described instead of local file paths, links. The course still assumes 5 hours a week; some modules now take longer than that to work through.
+
+## GitHub Pages
+
+`index.html` is a redirect to `learning_path.html` so the project-site root (`https://nikkoong.github.io/teach/`) opens the curriculum. Both pages carry `noindex, nofollow`: unlisted, not access-controlled — anyone with the URL can read it once Pages is enabled.
